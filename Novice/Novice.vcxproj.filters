@@ -103,5 +103,7 @@
     <ClInclude Include="C:\KamataEngine\DirectXGame\2d\ImGuiManager.h">
       <Filter>KamataEngine\Include</Filter>
     </ClInclude>
+    <ClInclude Include="IXNetSystem.h" />
+    <ClInclude Include="IXWebSocket.h" />
   </ItemGroup>
 </Project>
